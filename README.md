@@ -1,5 +1,8 @@
 # Waking Lands — web prototype
 
+Live: https://waking-lands-game.vercel.app/  
+GitHub: https://github.com/amanitamuscaria0110-ops/waking-lands
+
 Vite host + `public/prototype.riv`.
 
 Runtime artboard: `shell`  
