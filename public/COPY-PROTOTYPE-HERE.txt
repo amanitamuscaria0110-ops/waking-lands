@@ -1,0 +1,3 @@
+Export the open Rive file prototype as For runtime.
+Save it here as prototype.riv.
+The page loads /prototype.riv and starts on MainMenu.
